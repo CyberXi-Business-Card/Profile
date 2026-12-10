@@ -237,5 +237,20 @@
     "image": "Albara.png",
     "cover": "cover.png",
     "vCard": "Albara.vcf"
+  },
+    {
+    "id": "2946703815",
+    "name": "Ali Almunyif",
+    "position": "Cybersecurity Specialist",
+    "company": "CyberXi",
+    "website": "https://cyberxi.sa",
+    "bio": "GRC Specialist with expertise in Governance, Risk, and Compliance, helping organizations strengthen security, manage risks, and maintain compliance with regulatory and industry standards.",
+    "skills": ["Risk Management","Compliance & Regulatory Knowledge","Communication & Documentation"],
+    "linkedin": "N/A",
+    "email": "a.almunif@cyberx.sa",
+    "location": "Riyadh, Saudi Arabia",
+    "image": "ali.png",
+    "cover": "cover.png",
+    "vCard": "ali.vcf"
   }
 ]
