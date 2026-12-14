@@ -252,5 +252,21 @@
     "image": "Ali.png",
     "cover": "cover.png",
     "vCard": "ali.vcf"
+  },
+    
+    {
+    "id": "6902148753",
+    "name": "Yousef Aldhafiri",
+    "position": "Sr. Cybersecurity Specialist",
+    "company": "CyberXi",
+    "website": "https://cyberxi.sa",
+    "bio": "Sr. GRC Specialist with expertise in Governance, Risk, and Compliance, helping organizations strengthen security, manage risks, and maintain compliance with regulatory and industry standards.",
+    "skills": ["Risk Management","Compliance & Regulatory Knowledge","Communication & Documentation"],
+    "linkedin": "N/A",
+    "email": "yousef.aldhafiri@cyberx.sa",
+    "location": "Riyadh, Saudi Arabia",
+    "image": "Yousef.png",
+    "cover": "cover.png",
+    "vCard": "Yousef.vcf"
   }
 ]
